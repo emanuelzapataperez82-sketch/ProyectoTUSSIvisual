@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustración de una lavadora">
+  <rect width="400" height="260" fill="#e7f1ff"/>
+  <rect x="110" y="40" width="180" height="190" rx="14" fill="#ffffff" stroke="#0a3d8f" stroke-width="6"/>
+  <rect x="110" y="40" width="180" height="36" rx="10" fill="#0d6efd"/>
+  <circle cx="200" cy="150" r="58" fill="#8ec5ff" stroke="#0a3d8f" stroke-width="6"/>
+  <circle cx="200" cy="150" r="30" fill="#0d6efd" opacity=".6"/>
+  <circle cx="142" cy="90" r="6" fill="#ffc107"/>
+  <circle cx="162" cy="90" r="6" fill="#ffc107"/>
+  <text x="200" y="232" text-anchor="middle" font-family="Segoe UI, Arial" font-size="18" fill="#0a3d8f">Lavadoras</text>
+</svg>

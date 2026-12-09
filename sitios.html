@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitios de interés relacionados con la formación, la garantía al consumidor y el desarrollo web.">
+  <title>Sitios de interés | ReparaYa Hogar</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- ============ NAVEGACIÓN PRINCIPAL ============ -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html"><i class="bi bi-tools me-1"></i>ReparaYa Hogar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Sobre nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="productos.html">Productos o servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contáctanos</a></li>
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="sitios.html">Sitios de interés</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button class="btn btn-acento btn-sm px-3" id="btnAbrirLogin" data-bs-toggle="modal" data-bs-target="#modalLogin">Iniciar sesión</button>
+            <button class="btn btn-outline-light btn-sm px-3 d-none" id="btnCerrarSesion" type="button">Cerrar sesión</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ VENTANA MODAL: INICIO DE SESIÓN ============ -->
+  <div class="modal fade" id="modalLogin" tabindex="-1" aria-labelledby="modalLoginLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5 fw-bold" id="modalLoginLabel">Iniciar sesión</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <form id="formLogin" novalidate>
+          <div class="modal-body">
+            <div class="mb-3">
+              <label for="loginUsuario" class="form-label">Usuario</label>
+              <input type="text" class="form-control" id="loginUsuario" required autocomplete="username">
+              <div class="invalid-feedback">Escribe tu usuario.</div>
+            </div>
+            <div class="mb-3">
+              <label for="loginClave" class="form-label">Contraseña</label>
+              <input type="password" class="form-control" id="loginClave" required autocomplete="current-password">
+              <div class="invalid-feedback">Escribe tu contraseña.</div>
+            </div>
+            <div id="mensajeLogin" class="alert alert-danger d-none py-2"></div>
+            <p class="small text-secondary mb-2">Demo: usuario <code>aprendiz</code>, contraseña <code>SENA2026</code>.</p>
+            <p class="small mb-0">¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+          </div>
+          <div class="modal-footer">
+            <button type="submit" class="btn btn-primary w-100 fw-semibold">Ingresar</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ ENCABEZADO ============ -->
+  <header class="encabezado-pagina">
+    <div class="container fade-in">
+      <h1 class="display-6 fw-bold mb-2">Sitios de interés</h1>
+      <p class="lead mb-0">Enlaces externos sobre garantías, formación y las herramientas usadas en este proyecto.</p>
+    </div>
+  </header>
+
+  <!-- ============ ENLACES EXTERNOS ============ -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-mortarboard text-primary me-2"></i>SENA</h2>
+              <p class="text-secondary">Servicio Nacional de Aprendizaje, institución de formación del proyecto.</p>
+              <a href="https://www.sena.edu.co" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-shield-check text-primary me-2"></i>Superintendencia de Industria y Comercio</h2>
+              <p class="text-secondary">Información sobre protección al consumidor y garantías de los productos y servicios.</p>
+              <a href="https://www.sic.gov.co" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-bootstrap text-primary me-2"></i>Documentación de Bootstrap</h2>
+              <p class="text-secondary">Referencia oficial del framework CSS usado en este sitio.</p>
+              <a href="https://getbootstrap.com/docs/5.3/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-git text-primary me-2"></i>Documentación de Git</h2>
+              <p class="text-secondary">Manual oficial para el control de versiones con ramas, commits y fusiones.</p>
+              <a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-github text-primary me-2"></i>GitHub Pages</h2>
+              <p class="text-secondary">Cómo publicar un sitio estático directamente desde un repositorio.</p>
+              <a href="https://docs.github.com/es/pages" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card card-hover h-100 border-0 shadow-sm">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold"><i class="bi bi-emoji-smile text-primary me-2"></i>Bootstrap Icons</h2>
+              <p class="text-secondary">Catálogo oficial de íconos usados en el menú, las tarjetas y los botones.</p>
+              <a href="https://icons.getbootstrap.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm">Visitar sitio <i class="bi bi-box-arrow-up-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="pie-pagina py-4 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <span>© 2026 ReparaYa Hogar. Proyecto de formación SENA.</span>
+      <a href="#" class="link-light"><i class="bi bi-arrow-up"></i> Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/funciones.js"></script>
+</body>
+</html>
